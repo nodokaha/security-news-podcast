@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ：消したはずの情報が、まだ残っていた（2026年11月29日）</title>
+      <description>第14回「消したはずの情報が、まだ残っていた」。フェリシモでメールアドレス最大1,662,210件に漏えいのおそれ（20年前に終わった旧サービスのカード情報も対象に）、ZOZOが開発環境の弱点から侵入され最大約594万人分に漏えいのおそれ（KARTE経由とは別事案）、WordPressプラグインWP Rocketの弱点（CVE-2026-125812、深刻度9.8）が実際に悪用され始めた（修正版3.24.2へ更新を）、チケット販売のカンフェティで退会者を含む全会員の情報が流出。テーマは、消したはずの情報が、まだ残っていた。今日できるのは、更新と確認。</description>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep14-20261129</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep14.mp3" length="6950061" type="audio/mpeg"/>
+      <itunes:duration>7:14</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ：預けた情報は、どこへ行くのか（2026年11月28日）</title>
       <description>第13回「預けた情報は、どこへ行くのか」。マイナアプリの弱点3件（CVE-2026-130398ほか、修正版2026.11.0へ更新を）、三井ショッピングパークアプリの約311万人分の情報漏洩、ロリポップ!の約51万件とパスワード約12万件の漏洩（平文保存）、日経IDの約540万件がKARTE経由で漏洩。テーマは、預けた情報は、どこへ行くのか。今日できるのは、更新と確認。</description>
       <pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
