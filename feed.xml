@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ：今日から変わること、今日確かめること（2026年11月30日）</title>
+      <description>第15回「今日から変わること、今日確かめること」。AppleがemSignの証明書の信頼を今日11月30日から終了（発行時期を問わず、対象のサイトはiPhoneやMacで開けなくなる）、Telegramが古いiPhoneの利用者に警告（Webサイトを開くだけで乗っ取られるおそれ、最新版iOS 27.2.1／26.7.3へ更新を）、日本秘湯を守る会のメールアドレス182,361件の漏洩、三菱UFJ eスマート証券がKARTE経由で追加漏えい（総数約20万9,000件）。テーマは、今日から変わること、今日確かめること。今日できるのは、更新と確認。</description>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep15-20261130</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep15.mp3" length="5026989" type="audio/mpeg"/>
+      <itunes:duration>5:14</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ：消したはずの情報が、まだ残っていた（2026年11月29日）</title>
       <description>第14回「消したはずの情報が、まだ残っていた」。フェリシモでメールアドレス最大1,662,210件に漏えいのおそれ（20年前に終わった旧サービスのカード情報も対象に）、ZOZOが開発環境の弱点から侵入され最大約594万人分に漏えいのおそれ（KARTE経由とは別事案）、WordPressプラグインWP Rocketの弱点（CVE-2026-125812、深刻度9.8）が実際に悪用され始めた（修正版3.24.2へ更新を）、チケット販売のカンフェティで退会者を含む全会員の情報が流出。テーマは、消したはずの情報が、まだ残っていた。今日できるのは、更新と確認。</description>
       <pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
