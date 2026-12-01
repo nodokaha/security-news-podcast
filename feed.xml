@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ：終わったはずが、まだそこに（2026年12月2日）</title>
+      <description>第17回「終わったはずが、まだそこに」。Movable Typeの深刻な弱点（CVE-2026-125615、深刻度9.8、攻撃も確認、修正版9.3.2／9.0.12／8.8.8へ）、マイナアプリの弱点3件（12月1日に大臣が公表、旧「マイナポータルアプリ」の人は手動で更新を）、JTNマップ・登記簿図書館で利用者約18万件・契約者約10万件の流出のおそれ（パスワードと銀行口座の情報、11月30日に全員のパスワードを無効化）、Androidの詐欺対策が日本にも（電話の詐欺検出が広がる）。テーマは、終わったはずが、まだそこに。今日できるのは、更新と確認。</description>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep17-20261202</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep17.mp3" length="5247789" type="audio/mpeg"/>
+      <itunes:duration>5:27</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ：もう使ってない、は通じない（2026年12月1日）</title>
       <description>第16回「もう使ってない、は通じない」。産直通販「食べチョク」に不正アクセス（退会した人やお届け先、ふるさと納税の利用者まで対象、人数は精査中、同じパスワードの使い回しに注意）、IIJのメール基盤に不正アクセス（最大13事業者、最大309,342件のメールアドレスとパスワード、IIJmioは対象外）、デジタル庁をかたる偽メール（「電子証明書がまもなく失効」と偽サイトへ誘導、リンクを開かず削除を）、OpenSSLの修正版が今夜公開（4.1.1／4.0.4／3.5.10、12件の弱点、最も深刻なものでも「中程度」）。テーマは、もう使ってない、は通じない。今日できるのは、更新と確認。</description>
       <pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
