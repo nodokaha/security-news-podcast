@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ：もう使ってない、は通じない（2026年12月1日）</title>
+      <description>第16回「もう使ってない、は通じない」。産直通販「食べチョク」に不正アクセス（退会した人やお届け先、ふるさと納税の利用者まで対象、人数は精査中、同じパスワードの使い回しに注意）、IIJのメール基盤に不正アクセス（最大13事業者、最大309,342件のメールアドレスとパスワード、IIJmioは対象外）、デジタル庁をかたる偽メール（「電子証明書がまもなく失効」と偽サイトへ誘導、リンクを開かず削除を）、OpenSSLの修正版が今夜公開（4.1.1／4.0.4／3.5.10、12件の弱点、最も深刻なものでも「中程度」）。テーマは、もう使ってない、は通じない。今日できるのは、更新と確認。</description>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep16-20261201</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep16.mp3" length="5019693" type="audio/mpeg"/>
+      <itunes:duration>5:13</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ：今日から変わること、今日確かめること（2026年11月30日）</title>
       <description>第15回「今日から変わること、今日確かめること」。AppleがemSignの証明書の信頼を今日11月30日から終了（発行時期を問わず、対象のサイトはiPhoneやMacで開けなくなる）、Telegramが古いiPhoneの利用者に警告（Webサイトを開くだけで乗っ取られるおそれ、最新版iOS 27.2.1／26.7.3へ更新を）、日本秘湯を守る会のメールアドレス182,361件の漏洩、三菱UFJ eスマート証券がKARTE経由で追加漏えい（総数約20万9,000件）。テーマは、今日から変わること、今日確かめること。今日できるのは、更新と確認。</description>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
