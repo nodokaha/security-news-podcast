@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ：連絡が届いたら、まず公式から（2026年12月3日）</title>
+      <description>第18回「連絡が届いたら、まず公式から」。Chrome 158の更新で229件の弱点修正（うち最も深刻なものが21件、CVE-2026-141751など、再起動で反映を）、ビックカメラ・コジマ・ソフマップの3社合計1,520万4,757件が流出（メール配信の委託先への不正アクセス、12月3日から順次メールで連絡）、富国生命で最大52万人分の情報が流出（銀行口座番号も含む）、京都銀行のローン申込サイトで約1万人分が流出（26人分は免許証やマイナンバーカードの画像も）、ラクスルで延べ約511万件が流出のおそれ（KARTEとNotionの委託先経由）。テーマは、連絡が届いたら、まず公式から。今日できるのは、更新と確認。</description>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep18-20261203</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep18.mp3" length="4701741" type="audio/mpeg"/>
+      <itunes:duration>4:53</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ：終わったはずが、まだそこに（2026年12月2日）</title>
       <description>第17回「終わったはずが、まだそこに」。Movable Typeの深刻な弱点（CVE-2026-125615、深刻度9.8、攻撃も確認、修正版9.3.2／9.0.12／8.8.8へ）、マイナアプリの弱点3件（12月1日に大臣が公表、旧「マイナポータルアプリ」の人は手動で更新を）、JTNマップ・登記簿図書館で利用者約18万件・契約者約10万件の流出のおそれ（パスワードと銀行口座の情報、11月30日に全員のパスワードを無効化）、Androidの詐欺対策が日本にも（電話の詐欺検出が広がる）。テーマは、終わったはずが、まだそこに。今日できるのは、更新と確認。</description>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
