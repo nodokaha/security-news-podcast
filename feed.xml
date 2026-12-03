@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ："確認して"の前に、まず立ち止まって（2026年12月4日）</title>
+      <description>第19回「"確認して"の前に、まず立ち止まって」。スマホのアカウントを狙うフィッシングに注意（JC3が12月2日に注意喚起、Apple Account・Google アカウントを狙い「別の場所からログインされました」と偽サイトへ誘導、乗っ取られると不正送金や写真の流出も）、北國銀行で来店予約システムから延べ1万368人分の情報が漏洩のおそれ（口座番号も含む、システムは停止中）、テレ東BIZでKARTE経由の最大62万8,212件が漏洩のおそれ（氏名とメールアドレスが最大59万9,807件）、TeamViewer 15.84で5件の弱点を修正（CVE-2026-125689など、悪用報告なし）、CISA KEVにAcronis Backupの弱点 CVE-2026-87887 を追加（12月3日、実際に悪用確認、期限12月17日）。テーマは、"確認して"の前に、まず立ち止まって。今日できるのは、更新と確認。</description>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep19-20261204</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep19.mp3" length="6250029" type="audio/mpeg"/>
+      <itunes:duration>6:30</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ：連絡が届いたら、まず公式から（2026年12月3日）</title>
       <description>第18回「連絡が届いたら、まず公式から」。Chrome 158の更新で229件の弱点修正（うち最も深刻なものが21件、CVE-2026-141751など、再起動で反映を）、ビックカメラ・コジマ・ソフマップの3社合計1,520万4,757件が流出（メール配信の委託先への不正アクセス、12月3日から順次メールで連絡）、富国生命で最大52万人分の情報が流出（銀行口座番号も含む）、京都銀行のローン申込サイトで約1万人分が流出（26人分は免許証やマイナンバーカードの画像も）、ラクスルで延べ約511万件が流出のおそれ（KARTEとNotionの委託先経由）。テーマは、連絡が届いたら、まず公式から。今日できるのは、更新と確認。</description>
       <pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
