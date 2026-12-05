@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ：続報で、数字はふくらむ（2026年12月6日）</title>
+      <description>第21回「続報で、数字はふくらむ」。ミンカブ「みんかぶアセットプランナー」の続報で152,924人分の漏洩が確定（メールアドレス152,909件、金融機関とつなぐ情報は48,867件に拡大、口座番号やパスワードは保有しておらず漏れず）、家事代行ベアーズの続報で合計183,886人分に（顧客97,572人＋従業員86,314人、住所や口座の情報に加え鍵の管理情報まで、鍵を預けている人は発表の窓口へ自分で連絡を）、楽天証券の続報で原因が判明（テスト環境の設定漏れと本番データの使用、預り資産に被害が出た場合は補償を検討、調査チームも設置、漏洩は約441万件）。テーマは、続報で、数字はふくらむ。今日できるのは、更新と確認。</description>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep21-20261206</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep21.mp3" length="3598125" type="audio/mpeg"/>
+      <itunes:duration>3:45</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ：預けたものが、知らないうちに外へ（2026年12月5日）</title>
       <description>第20回「預けたものが、知らないうちに外へ」。LINEヤフーで9つのアプリから最長7年にわたりメールアドレスやログイン用トークンが広告効果測定サービスへ誤送信（設定の不備、不正アクセスではない、件数不明、口座・カード情報なし、二次被害なし）、家事代行ベアーズで利用者9万7000人分余りの情報が漏えい（氏名・住所・電話・メール・口座情報に加え鍵の管理情報まで）、ダイソーで店舗取り寄せの顧客情報26万6080件が漏洩（氏名・電話・注文内容など、カード・口座・住所・生年月日・パスワードは含まれず）、ChromeOS 16868.37.0で13件の弱点を修正（うち4件が最も深刻、CVE-2026-141839など、悪用報告なし）。テーマは、預けたものが、知らないうちに外へ。今日できるのは、更新と確認。</description>
       <pubDate>Sat, 05 Dec 2026 08:00:00 +0900</pubDate>
