@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ：預けたものが、知らないうちに外へ（2026年12月5日）</title>
+      <description>第20回「預けたものが、知らないうちに外へ」。LINEヤフーで9つのアプリから最長7年にわたりメールアドレスやログイン用トークンが広告効果測定サービスへ誤送信（設定の不備、不正アクセスではない、件数不明、口座・カード情報なし、二次被害なし）、家事代行ベアーズで利用者9万7000人分余りの情報が漏えい（氏名・住所・電話・メール・口座情報に加え鍵の管理情報まで）、ダイソーで店舗取り寄せの顧客情報26万6080件が漏洩（氏名・電話・注文内容など、カード・口座・住所・生年月日・パスワードは含まれず）、ChromeOS 16868.37.0で13件の弱点を修正（うち4件が最も深刻、CVE-2026-141839など、悪用報告なし）。テーマは、預けたものが、知らないうちに外へ。今日できるのは、更新と確認。</description>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep20-20261205</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep20.mp3" length="6602157" type="audio/mpeg"/>
+      <itunes:duration>6:52</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ："確認して"の前に、まず立ち止まって（2026年12月4日）</title>
       <description>第19回「"確認して"の前に、まず立ち止まって」。スマホのアカウントを狙うフィッシングに注意（JC3が12月2日に注意喚起、Apple Account・Google アカウントを狙い「別の場所からログインされました」と偽サイトへ誘導、乗っ取られると不正送金や写真の流出も）、北國銀行で来店予約システムから延べ1万368人分の情報が漏洩のおそれ（口座番号も含む、システムは停止中）、テレ東BIZでKARTE経由の最大62万8,212件が漏洩のおそれ（氏名とメールアドレスが最大59万9,807件）、TeamViewer 15.84で5件の弱点を修正（CVE-2026-125689など、悪用報告なし）、CISA KEVにAcronis Backupの弱点 CVE-2026-87887 を追加（12月3日、実際に悪用確認、期限12月17日）。テーマは、"確認して"の前に、まず立ち止まって。今日できるのは、更新と確認。</description>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
