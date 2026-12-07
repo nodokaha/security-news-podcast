@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ：止まった画面、届いた偽メール（2026年12月7日）</title>
+      <description>第22回「止まった画面、届いた偽メール」。109シネマズでシネマポイントカードの会員情報約170万件が漏えいのおそれ（会員番号・ログインID・氏名・生年月日・住所・電話・メール・パスワード、カード・決済情報なし、12月8日・9日は全館休館）、大阪ガスに不正アクセスで「マイ大阪ガス」など会員向けサービスを停止（会員数約179万件、ガス・電気の供給に影響なし）、フィッシング対策協議会をかたる「フィッシング対策ガード」の偽メールに注意（Android向け不正アプリへ誘導、協議会はアプリを配っていない）、Chromeが2027年3月15日からP-256の証明書に全面警告（利用者はブラウザを最新版に）。テーマは、止まった画面、届いた偽メール。今日できるのは、更新と確認。</description>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep22-20261207</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep22.mp3" length="4514349" type="audio/mpeg"/>
+      <itunes:duration>4:42</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ：続報で、数字はふくらむ（2026年12月6日）</title>
       <description>第21回「続報で、数字はふくらむ」。ミンカブ「みんかぶアセットプランナー」の続報で152,924人分の漏洩が確定（メールアドレス152,909件、金融機関とつなぐ情報は48,867件に拡大、口座番号やパスワードは保有しておらず漏れず）、家事代行ベアーズの続報で合計183,886人分に（顧客97,572人＋従業員86,314人、住所や口座の情報に加え鍵の管理情報まで、鍵を預けている人は発表の窓口へ自分で連絡を）、楽天証券の続報で原因が判明（テスト環境の設定漏れと本番データの使用、預り資産に被害が出た場合は補償を検討、調査チームも設置、漏洩は約441万件）。テーマは、続報で、数字はふくらむ。今日できるのは、更新と確認。</description>
       <pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
