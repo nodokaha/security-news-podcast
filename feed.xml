@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ：古い注文と、新しい更新（2026年12月15日）</title>
+      <description>第30回「古い注文と、新しい更新」。AppleがiOS 27.3など一斉更新（iPhone向けは137件の弱点を修正、macOS Golden Gate 27.3は268件、古い系統向け26.7.4は97件、悪用確認なし）、ヨドバシカメラでメールアドレス10,432,119件が流出（氏名・パスワード・カード情報は含まれず、名乗るメールのリンクに注意）、ジャストシステム「Just MyShop」で最大1,485,216件の会員情報が閲覧可能な状態（氏名・住所など、パスワード・カード情報なし、実際に見られた事実は確認されず）、ラコステ ジャパンで26,701人分の顧客情報が流出（多くは2011年から2013年の古い注文、カードの下4桁などを含む人19,612人、カード全桁・パスワードなし）、Apache OpenOfficeインストーラの弱点 CVE-2026-59264（細工したファイルと同じ場所で実行すると勝手に動かされるおそれ、最新版を公式から）。テーマは、古い注文と、新しい更新。確かめるのは、公式から。</description>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep30-20261215</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep30.mp3" length="5114157" type="audio/mpeg"/>
+      <itunes:duration>5:20</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ：止まった仕事場と、旅と買い物の会員証（2026年12月14日）</title>
       <description>第29回「止まった仕事場と、旅と買い物の会員証」。Wantedlyが不正アクセス確認で全サービスを一時停止（12月13日10時32分ごろ確認、14時8分から停止、個人情報への影響と再開時期は調査中）、じゃらんnetで最大4,559人分の個人情報が漏れたおそれ（氏名・住所など最大3,524人、カードの一部を含む人最大2,490人、パスワードとセキュリティコードは含まれず）、カインズ会員システムで会員番号のみ38万7,647件などが漏れたおそれ（12月13日第2報、ポイント履歴含む472件、氏名など含む16件、カード・パスワードなし、不正利用確認なし）、Apache HTTP Server 2.4.72で14件の弱点を修正（最も深刻なCVE-2026-137827はHTTP/2と逆引き設定のサーバーが対象、悪用報告なし）。テーマは、止まった仕事場と、旅と買い物の会員証。止まったときほど、確かめるのは公式から。</description>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0900</pubDate>
