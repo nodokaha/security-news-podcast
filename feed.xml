@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>セキュリティニュースまとめ：鍵の置き場所と、問い合わせの記録（2026年12月20日）</title>
+      <description>第35回「鍵の置き場所と、問い合わせの記録」。Microsoft Edge 159.0.4402.72が公開されChromiumのセキュリティ修正を取り込み（更新後は再起動を）、majicaの問い合わせ記録748,515件が漏えい（カード番号547件・銀行口座番号582件・パスポート番号169件を含み、セキュリティコードと有効期限は含まれず、二次被害報告なし）、1Passwordの自動入力から氏名・メール・カードの最初と最後の4桁が推測される弱点（修正版8.12.50.20、メール表示候補の設定を切る、悪用報告なし）、MetaのMuseを名乗る偽アプリ5件がFacebookのログイン状態を盗み削除済み（開発元がMetaか確認を）、Goveeのスマートホームでアカウント乗っ取りにつながる弱点CVE-2026-127225とCVE-2026-127226（サーバー側で修正済み、見覚えのない共有設定の確認を）。テーマは、鍵の置き場所と、問い合わせの記録。確かめるのは、公式から。</description>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">sekiyurithi-news-ep35-20261220</guid>
+      <enclosure url="https://nodokaha.github.io/security-news-podcast/ep35.mp3" length="7468077" type="audio/mpeg"/>
+      <itunes:duration>7:47</itunes:duration>
+      <itunes:image href="https://nodokaha.github.io/security-news-podcast/cover.jpg"/>
+    </item>
+    <item>
       <title>セキュリティニュースまとめ：切符と問い合わせ記録、更新は再起動まで（2026年12月19日）</title>
       <description>第34回「切符と問い合わせ記録、更新は再起動まで」。Chromeが今週2回目の緊急更新で16件の弱点を修正（最も深刻なCVE-2026-155242は細工したページで乗っ取られるおそれ、悪用報告なし、更新後は再起動を）、JR東日本「えきねっと」でJRE ID 13,336人分が漏えい（パスワードやカード情報の漏えいは確認なし、ログインは再開済み、名乗るメールのリンクに注意）、マイナポイント第2弾の事務局で問い合わせ記録57,795件と変更申請5,929件が漏えい（マイナンバーや暗証番号は含まれず）、エムスリーの海外子会社で調査協力者の個人情報が流出し謝礼用ギフト券に最大1億円の被害（口座や健康情報も含む可能性、人数調査中）、Node.jsの弱点 CVE-2026-143945 にJPCERTが注意喚起（修正版26.15.1、更新して再起動を）。テーマは、切符と問い合わせ記録、更新は再起動まで。確かめるのは、公式から。</description>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
